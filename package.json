@@ -1,0 +1,46 @@
+{
+  "name": "terraledger-sales-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TerraLedger — Sales Intelligence Platform & Sales Performance Analytics Dashboard",
+  "scripts": {
+    "dev": "next dev --webpack",
+    "build": "next build --webpack",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "generate-data": "tsx scripts/generate-dataset.ts",
+    "validate-data": "tsx scripts/validate-dataset.ts"
+  },
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "^5.3.1",
+    "@fontsource/newsreader": "^5.3.1",
+    "@fontsource/plus-jakarta-sans": "^5.3.1",
+    "clsx": "^2.1.1",
+    "d3-geo": "^3.1.1",
+    "framer-motion": "^12.43.0",
+    "lucide-react": "^1.92.0",
+    "next": "^16.5.1",
+    "papaparse": "^5.7.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-is": "^19.2.0",
+    "recharts": "^3.11.3",
+    "tailwind-merge": "^3.3.0",
+    "topojson-client": "^3.1.0",
+    "us-atlas": "^3.0.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.11",
+    "@types/d3-geo": "^3.1.0",
+    "@types/node": "^22.10.0",
+    "@types/papaparse": "^5.3.15",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@types/topojson-client": "^3.1.5",
+    "tailwindcss": "^4.1.11",
+    "tsx": "^4.19.2",
+    "typescript": "^5.8.2",
+    "vitest": "^3.1.1"
+  }
+}
