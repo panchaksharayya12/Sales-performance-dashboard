@@ -8,6 +8,7 @@ TerraLedger is a full-stack commercial sales analytics and business intelligence
 
 ## Live Deployment & Walkthrough
 
+- **Live Website (Vercel):** [TerraLedger — Sales Intelligence Platform](https://sales-performance-dashboard-orpin.vercel.app/)
 - **Walkthrough Recording:** [terraledger-walkthrough.webm](screenshots/terraledger-walkthrough.webm)
 - **Project Report:** [docs/project-report.md](docs/project-report.md)
 - **Calculations Specification:** [docs/business-calculations.md](docs/business-calculations.md)

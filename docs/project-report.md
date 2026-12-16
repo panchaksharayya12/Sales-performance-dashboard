@@ -2,6 +2,7 @@
 
 **Project:** TerraLedger — Sales Performance Dashboard (Project 01)  
 **Author:** Panchaksharayya  
+**Live Deployment:** https://sales-performance-dashboard-orpin.vercel.app/  
 **Repository:** https://github.com/panchaksharayya12/Sales-performance-dashboard  
 **Dataset:** `data/sales_data.csv` (Synthetic, 6,407 validated line items)
 
